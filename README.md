@@ -40,7 +40,7 @@ I am always open to collaborate on projects and innovative/disruptive ideas. Fin
 [![NPM Packages](https://img.shields.io/badge/-denisstasyev-24292f?logo=NPM&logoColor=white)](https://www.npmjs.com/~denisstasyev)
 [![Medium](https://img.shields.io/badge/-denisstasyev-292929?logo=Medium)](https://medium.com/@denisstasyev)
 [![Habr](https://img.shields.io/badge/-denisstasyev-629fbc?logo=Habr&logoColor=white)](https://habr.com/ru/users/denisstasyev/posts/)
-[![LinkedIn](https://img.shields.io/badge/-denisstasyev-0a66c2?logo=LinkedIn)](https://www.linkedin.com/in/denisstasyev/)
+[![LinkedIn](https://img.shields.io/badge/-dstasyev-0a66c2?logo=LinkedIn)](https://www.linkedin.com/in/dstasyev/)
 
 **📈 Stats**
 
