@@ -69,15 +69,3 @@ Happy to talk about architecture, web performance, AI integration, mentoring, an
 [![Habr](https://img.shields.io/badge/-denisstasyev-629fbc?logo=Habr&logoColor=white)](https://habr.com/ru/users/denisstasyev/posts/)
 
 You can also reach me on [Telegram](https://t.me/DenisStasyev).
-
-### 📈 Stats
-
-<a href="https://github.com/denisstasyev">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=denisstasyev&show_icons=true&theme=graywhite&count_private=true&include_all_commits=true&hide_rank=true"
-    alt="My GitHub stats"
-    align="middle"
-    height="200"
-    width="300"
-  />
-</a>
